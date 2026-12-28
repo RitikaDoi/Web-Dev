@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        /* Class Selector */
+        .purple{
+            color:blueviolet;
+        }
+
+        /* ID Selector */
+        #red{
+            color:brown;
+        }
+
+        /* Child Selectors */
+        div > p {
+            color:pink;
+            background-color: plum;
+        }
+
+        /* Descendant Selector */
+        div p{
+            color:pink;
+            background-color: plum;
+        }
+
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo Selector */
+        a:visited{
+            color:aquamarine;
+        }
+        
+        a:link{
+            color:bisque
+        }
+
+        a:active{
+            background-color: rgb(188, 116, 23);
+        }
+
+        a:hover{
+            background-color: rgb(16, 40, 14);
+        }
+
+        p:first-child{
+            background-color: rgb(133, 133, 223);
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+    
+
+    <div class="purple">
+        Hey it's me
+        <article>
+        <p>Para inside div</p>
+        </article>
+    </div>
+
+    <div id="red">
+        I am Rikaaa
+    </div>
+
+
+    <a href="https://www.google.com">Google</a>
+
+    <a href="https///www.google3.come">Google 3</a>
+
+    <div class="child">
+        <p>first child</p>
+        <p>second child</p>
+    </div>
+
+
+</body>
+</html>
